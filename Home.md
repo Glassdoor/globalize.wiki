@@ -1,1 +1,1 @@
-Welcome to the globalize wiki! BY: MOHAMMED ISRAIL
+Welcome to the globalize wiki!
